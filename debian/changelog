@@ -1,0 +1,13 @@
+prismlauncher (10.0.2-1) UNRELEASED; urgency=medium
+
+  * New upstream version.
+  * Update Standards-Version to 4.7.3 and watch file to Version 5.
+  * Stop repacking since upstream stopped vendoring.
+
+ -- Ben Westover <bjw@debian.org>  Sun, 11 Jan 2026 20:50:02 -0500
+
+prismlauncher (9.4+ds-1) unstable; urgency=medium
+
+  * Initial Package (Closes: #898972)
+
+ -- Ben Westover <me@benthetechguy.net>  Sat, 18 Oct 2025 20:29:02 -0400

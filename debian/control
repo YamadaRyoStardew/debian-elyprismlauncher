@@ -1,0 +1,32 @@
+Source: elyprismlauncher    
+Section: contrib/games
+Maintainer: Sense <sense@waifu.club>
+Build-Depends:
+ debhelper-compat (= 13),
+ cmake,
+ extra-cmake-modules,
+ pkgconf,
+ openjdk-17-jdk,
+ zlib1g-dev,
+ libtomlplusplus-dev,
+ libarchive-dev,
+ libqrencode-dev,
+ libcmark-dev,
+ libgamemode0,
+ gamemode,
+ gamemode-dev,
+ qt6-base-dev,
+ qt6-networkauth-dev,
+ cmark
+Standards-Version: 4.7.3
+Vcs-Git: https://github.com/ElyPrismLauncher/ElyPrismLauncher.git
+Vcs-Browser: https://github.com/ElyPrismLauncher/ElyPrismLauncher
+Homepage: https://elyprismlauncher.github.io/
+
+Package: elyprismlauncher
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}, libqt6svg6, qt6-image-formats-plugins, qt6-wayland, mesa-utils, pciutils
+Recommends: default-jre | java-runtime (>= 21), flite, x11-xserver-utils
+Suggests: libglfw3-wayland, gamemode, openjdk-8-jre | java-runtime (= 8), openjdk-17-jre | java-runtime (= 17)
+Provides: multimc, polymc
+Description: This fork of Prism Launcher adds integrated support for Ely.by accounts (MSA accounts can still be used).This is not endorsed by Prism Launcher or Ely.by. 
